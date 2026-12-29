@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 752" width="1200" height="752" role="img"><title>From a Service name to a remote Pod</title>
+<rect x="0" y="0" width="1200" height="752" rx="15" fill="#0b1728" stroke="none" stroke-width="1.7"/>
+<text x="42" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#58e6ce" font-weight="700" text-anchor="start" letter-spacing="2">07  /  KUBERNETES NETWORKING</text>
+<text x="1158" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#b6c8dc" font-weight="700" text-anchor="end" letter-spacing="1">SUFFYAN ALI   /   01</text>
+<text x="40" y="107" font-family="DejaVu Sans, sans-serif" font-size="37" fill="#eff6ff" font-weight="700" text-anchor="start" letter-spacing="0">From a Service name to a remote Pod</text>
+<text x="42" y="147" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#b6c8dc" font-weight="400" text-anchor="start" letter-spacing="0">One control plane, two workers and one network plugin per cluster. The same probes run in both.</text>
+<rect x="40" y="184" width="306" height="390" rx="18" fill="#0e2035" stroke="#32445e" stroke-width="1.7"/>
+<text x="62" y="220" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#86beff" font-weight="700" text-anchor="start" letter-spacing="1">WORKER A   /   CLIENTS</text>
+<rect x="398" y="184" width="404" height="390" rx="18" fill="#0e2035" stroke="#32445e" stroke-width="1.7"/>
+<text x="420" y="220" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#58e6ce" font-weight="700" text-anchor="start" letter-spacing="1">SERVICE PATH</text>
+<rect x="854" y="184" width="306" height="180" rx="18" fill="#0e2035" stroke="#32445e" stroke-width="1.7"/>
+<text x="876" y="220" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#86beff" font-weight="700" text-anchor="start" letter-spacing="1">KUBERNETES API</text>
+<rect x="854" y="381" width="306" height="193" rx="18" fill="#0e2035" stroke="#32445e" stroke-width="1.7"/>
+<text x="876" y="417" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#86beff" font-weight="700" text-anchor="start" letter-spacing="1">WORKER B   /   SERVER</text>
+<rect x="64" y="253" width="258" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="193.0" y="290" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">member</text>
+<text x="193.0" y="321" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">access = approved</text>
+<rect x="424" y="253" width="352" height="92" rx="15" fill="#132941" stroke="#58e6ce" stroke-width="1.7"/>
+<text x="600.0" y="290" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#58e6ce" font-weight="700" text-anchor="middle" letter-spacing="0">CoreDNS</text>
+<text x="600.0" y="321" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">fare.lan → ClusterIP</text>
+<rect x="424" y="437" width="352" height="92" rx="15" fill="#132941" stroke="#58e6ce" stroke-width="1.7"/>
+<text x="600.0" y="474" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#58e6ce" font-weight="700" text-anchor="middle" letter-spacing="0">kube-proxy rules</text>
+<text x="600.0" y="505" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Service IP → ready Pod IP</text>
+<rect x="878" y="253" width="258" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="1007.0" y="290" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">EndpointSlice</text>
+<text x="1007.0" y="321" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Ready address for fare</text>
+<rect x="878" y="437" width="258" height="92" rx="15" fill="#132941" stroke="#58e6ce" stroke-width="1.7"/>
+<text x="1007.0" y="474" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#58e6ce" font-weight="700" text-anchor="middle" letter-spacing="0">fare · v1</text>
+<text x="1007.0" y="505" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Pod IP · TCP 8080</text>
+<rect x="64" y="437" width="258" height="92" rx="15" fill="#132941" stroke="#ffd184" stroke-width="1.7"/>
+<text x="193.0" y="474" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#ffd184" font-weight="700" text-anchor="middle" letter-spacing="0">guest</text>
+<text x="193.0" y="505" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">access = pending</text>
+<path d="M322 299 L424 299" stroke="#58e6ce" stroke-width="2.8" fill="none"/>
+<path d="M424 299 l-9 -6 v12 Z" fill="#58e6ce"/>
+<text x="373" y="282" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#58e6ce" font-weight="600" text-anchor="middle" letter-spacing="0">DNS</text>
+<polyline points="322,324 375,324 375,454 424,454" stroke="#58e6ce" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M375 454 L424 454" stroke="#58e6ce" stroke-width="2.8" fill="none"/>
+<path d="M424 454 l-9 -6 v12 Z" fill="#58e6ce"/>
+<text x="337" y="400" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#58e6ce" font-weight="600" text-anchor="middle" letter-spacing="0">GET</text>
+<polyline points="878,299 828,299 828,389 683,389 683,437" stroke="#86beff" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M683 389 L683 437" stroke="#86beff" stroke-width="2.8" fill="none"/>
+<path d="M683 437 l-6 -9 h12 Z" fill="#86beff"/>
+<text x="733" y="376" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#86beff" font-weight="600" text-anchor="middle" letter-spacing="0">endpoint data</text>
+<path d="M776 481 L878 481" stroke="#58e6ce" stroke-width="2.8" fill="none"/>
+<path d="M878 481 l-9 -6 v12 Z" fill="#58e6ce"/>
+<text x="825" y="464" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#58e6ce" font-weight="600" text-anchor="middle" letter-spacing="0">VXLAN</text>
+<path d="M322 499 L389 499" stroke="#ffd184" stroke-width="2.5" fill="none"/>
+<path d="M389 490 L389 508" stroke="#ffd184" stroke-width="2.5" fill="none"/>
+<text x="372" y="532" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#ffd184" font-weight="600" text-anchor="middle" letter-spacing="0">deny</text>
+<rect x="40" y="605" width="1120" height="112" rx="15" fill="#12273f" stroke="none" stroke-width="1.7"/>
+<text x="66" y="648" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ffd184" font-weight="700" text-anchor="start" letter-spacing="0">Policy test</text>
+<text x="239" y="648" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#eff6ff" font-weight="400" text-anchor="start" letter-spacing="0">The guest calls the Pod IP directly. Change one label to allow it, then revoke it.</text>
+<text x="66" y="686" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#58e6ce" font-weight="700" text-anchor="start" letter-spacing="0">Flow evidence</text>
+<text x="239" y="686" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#eff6ff" font-weight="400" text-anchor="start" letter-spacing="0">Cilium sends verdicts to Hubble. Both clusters must pass the same client checks.</text>
+</svg>

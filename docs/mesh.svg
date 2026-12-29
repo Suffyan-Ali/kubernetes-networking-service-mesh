@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img"><title>Canary routing and workload identity</title>
+<rect x="0" y="0" width="1200" height="760" rx="15" fill="#0b1728" stroke="none" stroke-width="1.7"/>
+<text x="42" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#58e6ce" font-weight="700" text-anchor="start" letter-spacing="2">07  /  KUBERNETES NETWORKING</text>
+<text x="1158" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#b6c8dc" font-weight="700" text-anchor="end" letter-spacing="1">SUFFYAN ALI   /   02</text>
+<text x="40" y="107" font-family="DejaVu Sans, sans-serif" font-size="37" fill="#eff6ff" font-weight="700" text-anchor="start" letter-spacing="0">Canary routing and workload identity</text>
+<text x="42" y="147" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#b6c8dc" font-weight="400" text-anchor="start" letter-spacing="0">The client uses plain HTTP to reach an internal gateway. The gateway authenticates to both releases.</text>
+<rect x="40" y="185" width="286" height="369" rx="18" fill="#0e2035" stroke="#32445e" stroke-width="1.7"/>
+<text x="62" y="221" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#86beff" font-weight="700" text-anchor="start" letter-spacing="1">SHORE   /   NO SIDECAR</text>
+<rect x="364" y="185" width="796" height="369" rx="18" fill="#0e2035" stroke="#32445e" stroke-width="1.7"/>
+<text x="386" y="221" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#58e6ce" font-weight="700" text-anchor="start" letter-spacing="1">PIER   /   ISTIO MESH</text>
+<rect x="64" y="293" width="238" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="183.0" y="330" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">plain</text>
+<text x="183.0" y="361" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Host: ferry.test</text>
+<rect x="408" y="293" width="312" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="564.0" y="330" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">crossing-istio</text>
+<text x="564.0" y="361" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">ClusterIP · HTTP port 80</text>
+<path d="M302 339 L408 339" stroke="#86beff" stroke-width="2.8" fill="none"/>
+<path d="M408 339 l-9 -6 v12 Z" fill="#86beff"/>
+<text x="355" y="323" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#86beff" font-weight="600" text-anchor="middle" letter-spacing="0">HTTP</text>
+<rect x="884" y="238" width="250" height="92" rx="15" fill="#132941" stroke="#58e6ce" stroke-width="1.7"/>
+<text x="1009.0" y="275" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#58e6ce" font-weight="700" text-anchor="middle" letter-spacing="0">fare-v1</text>
+<text x="1009.0" y="306" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Envoy + app · 8080</text>
+<rect x="884" y="416" width="250" height="92" rx="15" fill="#132941" stroke="#ffd184" stroke-width="1.7"/>
+<text x="1009.0" y="453" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#ffd184" font-weight="700" text-anchor="middle" letter-spacing="0">fare-v2</text>
+<text x="1009.0" y="484" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Envoy + app · 8080</text>
+<polyline points="720,339 766,339 766,284 884,284" stroke="#58e6ce" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M766 284 L884 284" stroke="#58e6ce" stroke-width="2.8" fill="none"/>
+<path d="M884 284 l-9 -6 v12 Z" fill="#58e6ce"/>
+<polyline points="766,339 766,462 884,462" stroke="#ffd184" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M766 462 L884 462" stroke="#ffd184" stroke-width="2.8" fill="none"/>
+<path d="M884 462 l-9 -6 v12 Z" fill="#ffd184"/>
+<text x="821" y="267" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#58e6ce" font-weight="600" text-anchor="middle" letter-spacing="0">90%</text>
+<text x="821" y="446" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#ffd184" font-weight="600" text-anchor="middle" letter-spacing="0">10%</text>
+<text x="825" y="361" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="600" text-anchor="middle" letter-spacing="0">mTLS</text>
+<text x="564" y="430" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#eff6ff" font-weight="700" text-anchor="middle" letter-spacing="0">GET /fare</text>
+<text x="564" y="466" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#ffd184" font-weight="500" text-anchor="middle" letter-spacing="0">X-Release: preview</text>
+<text x="564" y="497" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#b6c8dc" font-weight="400" text-anchor="middle" letter-spacing="0">Always selects v2 in canary mode</text>
+<text x="183" y="450" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#ffa59b" font-weight="600" text-anchor="middle" letter-spacing="0">Direct plaintext</text>
+<text x="183" y="480" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#b6c8dc" font-weight="400" text-anchor="middle" letter-spacing="0">to a fare Pod fails</text>
+<text x="183" y="507" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#b6c8dc" font-weight="400" text-anchor="middle" letter-spacing="0">under STRICT</text>
+<rect x="40" y="582" width="1120" height="142" rx="15" fill="#12273f" stroke="none" stroke-width="1.7"/>
+<text x="65" y="627" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#58e6ce" font-weight="700" text-anchor="start" letter-spacing="0">Identity</text>
+<text x="216" y="627" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#eff6ff" font-weight="400" text-anchor="start" letter-spacing="0">Only the gateway and inspector service accounts may call GET /fare on port 8080.</text>
+<text x="65" y="682" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#86beff" font-weight="700" text-anchor="start" letter-spacing="0">Rollback</text>
+<text x="216" y="682" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#eff6ff" font-weight="400" text-anchor="start" letter-spacing="0">Replace the route with v1 only. Recheck both ordinary and preview requests.</text>
+</svg>
