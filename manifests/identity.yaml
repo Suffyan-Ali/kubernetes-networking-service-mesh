@@ -1,0 +1,18 @@
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata: {name: fare-readers, namespace: pier}
+spec:
+  selector:
+    matchLabels: {app: fare}
+  action: ALLOW
+  rules:
+    - from:
+        - source:
+            principals:
+              - cluster.local/ns/pier/sa/inspector
+              - cluster.local/ns/pier/sa/crossing-istio
+      to:
+        - operation:
+            methods: [GET]
+            paths: [/fare]
+            ports: ["8080"]

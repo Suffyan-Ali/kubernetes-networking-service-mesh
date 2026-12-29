@@ -1,0 +1,20 @@
+# Keep the Service implementation constant for the comparison.
+kubeProxyReplacement: false
+ipam:
+  mode: kubernetes
+routingMode: tunnel
+tunnelProtocol: vxlan
+cni:
+  exclusive: false
+operator:
+  replicas: 1
+hubble:
+  enabled: true
+  relay:
+    enabled: true
+  ui:
+    enabled: false
+# Istio owns HTTP policy and routing.
+l7Proxy: false
+envoy:
+  enabled: false
